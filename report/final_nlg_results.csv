@@ -1,0 +1,10 @@
+Model,BLEU-4,ROUGE-1,ROUGE-2,ROUGE-L,METEOR,Time(s)
+model_a_lr,0.1778,1.0,0.0,1.0,0.5,0.1
+model_a_nb,0.1778,1.0,0.0,1.0,0.5,0.0
+model_a_kmeans,—,—,—,—,—,0.1
+model_a_lp,—,—,—,—,—,0.0
+model_a_sv,0.1778,1.0,0.0,1.0,0.5,0.1
+model_a_stack,0.1778,1.0,0.0,1.0,0.5,0.2
+model_b_dist_lr,0.0,0.0,0.0,0.0,0.0,0.1
+model_b_dist_rf,0.0,0.0,0.0,0.0,0.0,0.4
+model_b_hint,0.0,0.0,0.0,0.0,0.0,0.3
